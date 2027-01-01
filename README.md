@@ -13,7 +13,6 @@
 
 ```yaml
 now:      Software Developer Intern @ Gravityer   # Django APIs, Google Ads API, OAuth 2.0
-founder:  ListenInn Foundation                    # mental-health NGO
 degree:   B.Tech CSE, BBD Engineering College     # 2022-2026
 based_in: Lucknow, India
 open_to:  [software development, data analytics]
@@ -49,13 +48,13 @@ A self-hosted engine like Zapier or n8n. Draw a workflow or describe it in plain
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://listeninnfoundation.vercel.app"><img src="assets/listeninn.jpg" width="100%" alt="Home page of the ListenInn Foundation website" /></a>
+<a href="https://github.com/shivam-srivastava-031/Telegram_linkedin_post"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/postbot-dark.svg" /><img src="assets/postbot-light.svg" width="100%" alt="Diagram: each graphic is checked for valid SVG, margins, overlap and contrast, and repaired if it fails." /></picture></a>
 
-### [ListenInn Foundation](https://listeninnfoundation.vercel.app)
+### [LinkedIn Post Bot](https://github.com/shivam-srivastava-031/Telegram_linkedin_post)
 
-The live site for the NGO I founded. Its Gemini assistant sticks to questions about the foundation, and staff can edit the counseling page without code.
+Send a Telegram bot a topic and get a LinkedIn post with a matching graphic. It checks each graphic in headless Chromium and has Gemini fix what fails.
 
-`React` `TypeScript` `Supabase` `Gemini API`
+`Python` `Gemini API` `Playwright` `Docker`
 
 </td>
 <td width="50%" valign="top">
@@ -78,7 +77,6 @@ A multi-agent simulation where a claim only becomes knowledge by passing statist
 
 | Project | What it does | Built with |
 |---|---|---|
-| [LinkedIn Post Bot](https://github.com/shivam-srivastava-031/Telegram_linkedin_post) | Drafts a post and a matching graphic from Telegram, and repairs broken layouts | `Gemini API` `Playwright` |
 | [PixelPaw](https://github.com/shivam-srivastava-031/PixelPaw) | Replies to YouTube comments, runs live chat and shows OBS alerts | `Python` |
 | [Dev-audio](https://github.com/shivam-srivastava-031/Dev-audio) ([demo](https://shivam-srivastava-031.github.io/Dev-audio/)) | Turns text, PDFs and scanned pages into speech | `EasyOCR` `Kokoro-82M` |
 | [Emotion Detection](https://github.com/shivam-srivastava-031/Dev-Emotion-Detection) | Labels text with one of seven emotions and charts the trend | `FastAPI` `DistilRoBERTa` `React` |
@@ -94,7 +92,7 @@ A multi-agent simulation where a claim only becomes knowledge by passing statist
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg" />
-  <img src="assets/stack-light.svg" alt="Python, TypeScript, JavaScript, Django, FastAPI, PostgreSQL, Redis, React, Tailwind CSS, Supabase, Docker, nginx, GitHub Actions, TensorFlow, Vercel, Git" />
+  <img src="assets/stack-light.svg" alt="Python, TypeScript, JavaScript, Django, FastAPI, PostgreSQL, Redis, React, Tailwind CSS, Vite, Docker, nginx, GitHub Actions, TensorFlow, Vercel, Git" />
 </picture>
 
 `Celery` `SQLAlchemy` `Gemini API` `Claude API` `Ollama` `Hugging Face` `Playwright` `pytest`
