@@ -67,5 +67,3 @@ A reproducible multi-agent simulation. Agents propose claims about their world, 
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shivam-srivastava-031/shivam-srivastava-031/output/github-snake-dark.svg" />
   <img alt="Snake animation of my GitHub contributions" src="https://raw.githubusercontent.com/shivam-srivastava-031/shivam-srivastava-031/output/github-snake.svg" width="100%" />
 </picture>
-
-[LeetCode](https://leetcode.com/u/shivam-srivastava-031/) · [GeeksforGeeks](https://www.geeksforgeeks.org/user/shivam-srivastava-031/) · [HackerRank](https://www.hackerrank.com/profile/shivam_srivast31) · [X](https://x.com/ShivamS03097745)
