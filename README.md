@@ -99,9 +99,11 @@ A multi-agent simulation where a claim only becomes knowledge by passing statist
 
 </div>
 
-## 🐍 Contributions
+## ⚡ Recent activity
 
+<a href="https://github.com/shivam-srivastava-031?tab=repositories">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shivam-srivastava-031/shivam-srivastava-031/output/github-snake-dark.svg" />
-  <img alt="Snake animation of my GitHub contributions" src="https://raw.githubusercontent.com/shivam-srivastava-031/shivam-srivastava-031/output/github-snake.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shivam-srivastava-031/shivam-srivastava-031/output/activity-dark.svg" />
+  <img alt="Latest commit in each of my projects, and my code by language" src="https://raw.githubusercontent.com/shivam-srivastava-031/shivam-srivastava-031/output/activity-light.svg" width="100%" />
 </picture>
+</a>
