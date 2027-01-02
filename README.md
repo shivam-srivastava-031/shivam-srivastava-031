@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg" />
-  <img src="assets/hero-light.svg" width="100%" alt="Shivam Kumar Srivastava. Python backend developer: APIs, workflow engines, LLM tools." />
+  <img src="assets/hero-light.svg" width="100%" alt="Shivam Kumar Srivastava. Full Stack AI Engineer: LLM tools, RAG, Python backends." />
 </picture>
 
 <a href="https://shivam-personal-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-1a7f37?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
@@ -12,10 +12,10 @@
 </div>
 
 ```yaml
-now:      Software Developer Intern @ Gravityer   # Django APIs, Google Ads API, OAuth 2.0
-degree:   B.Tech CSE, BBD Engineering College     # 2022-2026
+now:      Associate Python Developer @ Gravityer  # lead-finding AI, outreach automation, Django
+degree:   B.Tech CSE, BBD Engineering College      # 2022-2026
 based_in: Lucknow, India
-open_to:  [software development, data analytics]
+building: [LLM apps, RAG, evals, workflow engines]
 ```
 
 ## 🚀 Featured projects
